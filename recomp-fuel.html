@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#181B17">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#14160F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Recomp Fuel">
+<meta name="application-name" content="Recomp Fuel">
+<meta name="description" content="A 7-day body-recomposition meal plan with recipes and a shopping list.">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFRklEQVR42u3df0yUZQDA8Ve4Xt9NuEvsphtGoodYE1iCjrMtwGWujU05RY2lZ6s2NzZl6ZaBP2pTxo86GmS0UROULBPhDqqt1QpUmAmUYsZBgtQ4TFgO4YLb7YD+oDmlaz6Erbt7v98/4bnj3ft87nnvOe+dsxaEz5eIvBXEKSBwEDgIHAQOAgeBg8BB4CBwEDiIwEHgIHAQOAgcBA4CB4GDwEHgIAIHgYPAQeAgcBA4CBwEDgIHgYMIHAQOAgeBg8BB4CBwEDgIHAQOAgcROAgcBA4CB4GDwEHgIHAQOAgcROCg+6fxnUP59drPD+R5XC7XHyMjIyMj/f3913t6rvf80nblynfNzS6XyxcOT7Ci4pKi4mJwPOAURVEUZV5Y2KMLF8avWDH5Q7fb3dLaesZqrfv8ixkq4bISaMmyvNpofDs/v7nx/Gt794TMmcPcg2NqOp0uc+fOhq+/Mm3YwPSDw0t6vf6dtwotBfmKooAAHF7aZDKdPvlRSEgIDsDhpbjY2PKyMtYPcHhv1cqENw8e4DyAw3vPb968JiWZ8wAO7x3KyQkODuY8gMNLkYsWrU9N5TzcnYZTcCfz9m3VNtvMnyfDbD7f2ASO/6dCS9FP9navv5otz35Yp4syGIyJiU88vmxaT/tkXFx4eLjD4eB14sc4frh8SeSluWplQkFu7uLISPFnfiYlpaKyEhaB/57jYnNLapqp3W4Xf0jM8uWYUMsbUqfTmbk7a2xsTHD8dK9E4PDvrnV1fVNfLzhYr9djQl1bWfG9Q2hoKCbUhaPvxg3BkQ9p2NurDIdnzCM4cnBwEBPqwqGf94gojtu3MaEuHAnx8YIju7q7MaEiHFqt9rl1zwoObmn9HhN3Cvz3X4dycsT3IBdbmmf+F09WVEz3Ib5wI4K6Vg5FUfKOHE7faBK9pnR1X7rcxoIRsCuHLMs6nS7KYHjKmLg1PX1aH2pVfvIxIPwex79Yt+/bwMDAqdNVgFDdbkWkw3l5TqeT8wCOqdWfPVtjq+U8gGNqHZ2dmbuzOA/gmFpvr2PHy68MDw9DARz31HThQmpamqOvDweq2MoKNjo6+n7ZByVHj3qEvwcEjsDP4/HU2GoLLZbfbt5k+sHxV/aOjlNVVVZb7e+3bv2nf4hbE/yvb+sbPjxWznoQ4G9IM8zmCENUhCHK+HSS2+0WfNRLL+54LCKCKVfLbsXR13fs+HHBwbIs7399H1Ouoq1syXulg4OiX99at3btaqORWVcLjqGhoXdLS8XHv7Gfu+lVg0OSpPITJ3p7RW9wXRYdnbF1CxOvFhxut7uwyCI+fk9WllarZe5VgUOSJGtt3Y9XrwoODps799Vdu5h7teCYmJg4kl8gPn77theWLFnM9KsChyRJjU1NDefOCQ7WBAcfzM5m+tWCQ5Kk3PyC8fFxwcEpSUlrkpMRoBYc7XZ7tdUqPv5AdraGm2P/uVkLwuf7yKGI/58Vf/+XrbZ4n5vj2FaPv+Pw+9eND7K4+8D8mgjfIaUAxeGzy4YfHSErB4GDwOFHOwLekFJg5vdb2cmXJp9zgGPaMxG9dOmXn9UFBYkukJ9Wndm7z/tXCWfyGR2XFV+so7OzqrpGfHz6RlNsTAwXlMl86ONzYuUgcBA4CBwEDiJwEDgIHAQOAgeBg8BB4CBwEDiIwEHgIHAQOAgcBA4CB4GDwEHgIHAQgYPAQeAgcBA4CBwEDgIHgYPAQQQOAgeBg8BB4CBwEDgIHAQOAgcROAgcBA4CB4GDwEHgIHAQOAgcBA4icBA4CBwEDgIHgYPAQeAgcBA4iO7pT0xEVpSwnLd9AAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFRklEQVR42u3df0yUZQDA8Ve4Xt9NuEvsphtGoodYE1iCjrMtwGWujU05RY2lZ6s2NzZl6ZaBP2pTxo86GmS0UROULBPhDqqt1QpUmAmUYsZBgtQ4TFgO4YLb7YD+oDmlaz6Erbt7v98/4bnj3ft87nnvOe+dsxaEz5eIvBXEKSBwEDgIHAQOAgeBg8BB4CBwEDiIwEHgIHAQOAgcBA4CB4GDwEHgIAIHgYPAQeAgcBA4CBwEDgIHgYMIHAQOAgeBg8BB4CBwEDgIHAQOAgcROAgcBA4CB4GDwEHgIHAQOAgcROCg+6fxnUP59drPD+R5XC7XHyMjIyMj/f3913t6rvf80nblynfNzS6XyxcOT7Ci4pKi4mJwPOAURVEUZV5Y2KMLF8avWDH5Q7fb3dLaesZqrfv8ixkq4bISaMmyvNpofDs/v7nx/Gt794TMmcPcg2NqOp0uc+fOhq+/Mm3YwPSDw0t6vf6dtwotBfmKooAAHF7aZDKdPvlRSEgIDsDhpbjY2PKyMtYPcHhv1cqENw8e4DyAw3vPb968JiWZ8wAO7x3KyQkODuY8gMNLkYsWrU9N5TzcnYZTcCfz9m3VNtvMnyfDbD7f2ASO/6dCS9FP9navv5otz35Yp4syGIyJiU88vmxaT/tkXFx4eLjD4eB14sc4frh8SeSluWplQkFu7uLISPFnfiYlpaKyEhaB/57jYnNLapqp3W4Xf0jM8uWYUMsbUqfTmbk7a2xsTHD8dK9E4PDvrnV1fVNfLzhYr9djQl1bWfG9Q2hoKCbUhaPvxg3BkQ9p2NurDIdnzCM4cnBwEBPqwqGf94gojtu3MaEuHAnx8YIju7q7MaEiHFqt9rl1zwoObmn9HhN3Cvz3X4dycsT3IBdbmmf+F09WVEz3Ib5wI4K6Vg5FUfKOHE7faBK9pnR1X7rcxoIRsCuHLMs6nS7KYHjKmLg1PX1aH2pVfvIxIPwex79Yt+/bwMDAqdNVgFDdbkWkw3l5TqeT8wCOqdWfPVtjq+U8gGNqHZ2dmbuzOA/gmFpvr2PHy68MDw9DARz31HThQmpamqOvDweq2MoKNjo6+n7ZByVHj3qEvwcEjsDP4/HU2GoLLZbfbt5k+sHxV/aOjlNVVVZb7e+3bv2nf4hbE/yvb+sbPjxWznoQ4G9IM8zmCENUhCHK+HSS2+0WfNRLL+54LCKCKVfLbsXR13fs+HHBwbIs7399H1Ouoq1syXulg4OiX99at3btaqORWVcLjqGhoXdLS8XHv7Gfu+lVg0OSpPITJ3p7RW9wXRYdnbF1CxOvFhxut7uwyCI+fk9WllarZe5VgUOSJGtt3Y9XrwoODps799Vdu5h7teCYmJg4kl8gPn77theWLFnM9KsChyRJjU1NDefOCQ7WBAcfzM5m+tWCQ5Kk3PyC8fFxwcEpSUlrkpMRoBYc7XZ7tdUqPv5AdraGm2P/uVkLwuf7yKGI/58Vf/+XrbZ4n5vj2FaPv+Pw+9eND7K4+8D8mgjfIaUAxeGzy4YfHSErB4GDwOFHOwLekFJg5vdb2cmXJp9zgGPaMxG9dOmXn9UFBYkukJ9Wndm7z/tXCWfyGR2XFV+so7OzqrpGfHz6RlNsTAwXlMl86ONzYuUgcBA4CBwEDiJwEDgIHAQOAgeBg8BB4CBwEDiIwEHgIHAQOAgcBA4CB4GDwEHgIHAQgYPAQeAgcBA4CBwEDgIHgYPAQQQOAgeBg8BB4CBwEDgIHAQOAgcROAgcBA4CB4GDwEHgIHAQOAgcBA4icBA4CBwEDgIHgYPAQeAgcBA4iO7pT0xEVpSwnLd9AAAAAElFTkSuQmCC">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiUmVjb21wIEZ1ZWwgXHUyMDE0IDctRGF5IFBsYW4iLCJzaG9ydF9uYW1lIjoiUmVjb21wIEZ1ZWwiLCJzdGFydF91cmwiOiIuLyIsInNjb3BlIjoiLi8iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsIm9yaWVudGF0aW9uIjoicG9ydHJhaXQiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI0ZBRjdGMiIsInRoZW1lX2NvbG9yIjoiIzE4MUIxNyIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFGbDBsRVFWUjQydTNkYjB5VWRRREE4ZnNEcjd6VE93NkVaRExJTzB1b0E2ZlpRTnRzODhEUUYwektuQXRsTHRiVXpUOEpUZHJFamNLazhvVU81RVZiQ0VIUkNrVERrT2d2VXNsZjRYRE54YjlDWWNzUjNCMGNEZTZBM2x6aHJVSFA4M2pENCs3N2VldnZlYno5N252UDMzc09lVmg0cUF5UVNzRVVnSUJBUUNBZ0VCQkFRQ0FnRUJBSUNDQWdFQkFJQ0FRRUVCQUlDQVFFQWdJSUNBUUVBZ0lCZ1lBQUFnSUJnWUJBUUFBQmdZQkFRQ0FnZ0lCQVFDQWdFQkJBUUNBZ0VCQUlDQVFFRUJBSUNBUUVBZ0lJQ0FRRUFnSUJBUVFFQWdJQmdZQUFBZ0lCZ1lCQVFBQUI0YUVFZU5zTEN0SnFQYlVxNS9UMHhNU0UwK25rYmZhamdEcGFtajI3UW9mRE1XNjNEdzBOOWZYMzkvWC8xbWsyMzJ4cUdyZmJIMzdOQXozZGoyU0tJdlFHQWxvOGdZR0JXbzFHcTlIRVJFZTd0a3hPWi91dGpxczFOVlhWMVI0cHlaL0p3OEpEdmVvRkxlYkhldHh1Lzd5cTZrTGh4ZUhoWWJaQUhFU0xwbHEyTEQwdHJlSHIrb3dEQndLVVNqWW5CQ1FwSTVYcTFKdlpuNWFYaFlTRU1Cc0VKTkV6R3pkK2VhWDZxWmdZcG9LQUpBcGR1YkxzVXJGK3pScW1nb0FrQ3RKcXkwc3U2WFE2cG9LQUpIb3NMT3hNYmk3elFFRFN2WkNVdURNNW1Ya2dJT2t5ang5VEtKZ2NBcExxOGFnb05rSkNCREFGODluNzh1NnJOVFdlV2x2R3dVTjE5ZlVFNUYwV2VGY1VDb1ZhclE3V0JjVWFZNU5NcGlUVE5yRzdwR2MzYlFyU2FrZEdSL2tzK2VNdWJHWm14bXExOXZiMVYxVlh2M2I0Y09LT25kMDlQYUxXb0ZRcW45KzZsVVE0QnBMSlpMSmZ1N3RUOSt6NWZXQkExRkpQYzJHYWdQNWxzVml6VG1hTFdpUTZlaDJKRU5DY204M041cTR1NGVQRFY2MGlFUUp5MDlEWUtIeXdXcVVtRVFKeU16QndWL2hnbFZwRklnVGtabXg4WFBqZ3Z5WW1TSVNBM0t4WXZsekVjYmZWU2lJRTVDWXlNbEw0NEpHUkVSSWhJRGZQYmRrc2ZQQXZkKzZRQ0FITlNZaVBqMWtuNHRKT2Exc2JpU3pNajI2bWFqUXIzajJUSjJxUjVwWldULzN2SHhSZGxMYWdWejNFNDc5Ym9MVUdRMlZGUmNUcTFjSVhhV2x0Rlh2cmd5MlE3NURMNVNxVktpUTRPTTVvVERTWmtremJsQ0tmL0NyL3BJSStmRHdneWZ1Ri96VTROSFR0K25YNllCY21VVzVlM3VUa0pQTkFRRkw4Y09OR2JkMVh6QU1CU1hIMzNyMWpKektaQndLU1lteHNMUDNWakQrNUFFMUFFdnh4Ly83ZS9lbGl2L2xLUUpESlpMSmJuWjA3VWxJNnpXYW13bzlPNHozQ1pyT2RMeWdzTGkzbDF4UUpTSFE2bjFWV1hTZ3NITFZZU0lHQVJHaHJieTh1L2FpdXZuN1JMdmJ3WUtHdkhTOTc4S2xURHFLWHFveURoeUwwaGdpOUllcUpKM3Q2ZTRVdm1MeDllMEo4UEc4L1oyRXUwOVBUZWZuNW9oYkp6VG5GRDJzUzBKeHZ2djN1NTZZbTRlUFhHZ3o3MGw2aEFBS2E4L1k3WjJkblo0V1BQM0gwS0w5bVIwQnp1bTdmdnZLRmlFTmp0VnA5TXBQYlhnVDBnUHh6NTZhbXBvU1AzLzFpYWx5c2tRNEl5R1Z3Y1BERGtsTGg0K1Z5ZVc3T2FibGNUZ29FNUZKUVZHU3hpSGdnTUM3VytGTHFMbElnSUJlYnpYYStzRURVSXRsWldXbzF2Nk5BUVA4b0xTc1g5VUNGVHFkNy9jZ1JhaUFnRjRmRGNmYTk5MFV0c245Zm1rR3ZKd2dDY3JsV1c5dmUwU0Y4ZklCUytkYnBISUlRYTJuL3dibjVibkdiTjNqcFRXSmptNjk5NWNqWDdzWjdiVG9Qdmp4ZnlvaXZ0SUtBbHNqbVo4bTlUclpBSUNBUUVPYzRQbnd1eGhZSW5NYi81OFBOZFNBQzh2ejd0R1Z6d3NjbEphTFdVM241OHZHc04rYjdWNDljODJRWHRtUTAvdmpUOXcwTm9oYlpsWkt5WWYxNjlsTUw4THBiR1dBTEJBSUNDQWdFQkFJQ0FRRUVCQUlDQVlHQUFBSUNBWUdBUUVBZ0lJQ0FRRUFnSUJBUVFFQWdJQkFRQ0FnZ0lCQVFDQWdFQkJBUUNBZ0VCQUlDQ0FnRUJBSUNBWUdBQUFJQ0FZR0FRRUFBQVlHQVFFQWdJSUNBUUVBZ0lCQVFRRUFnSUJBUUNBZ0VCQkFRQ0FnRUJBSUNDQWdFQkFJQ0FRRUVCQUlDQVlHQUFBSUNBWUdBUUVBZ0lJQ0E4SWo4RFJMM2RaZnFNeko3QUFBQUFFbEZUa1N1UW1DQyIsInNpemVzIjoiMTkyeDE5MiIsInR5cGUiOiJpbWFnZS9wbmciLCJwdXJwb3NlIjoiYW55In0seyJzcmMiOiJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFQN2tsRVFWUjQydTNkYVhTVjlaM0E4Vnh1UWhKRW9Sb1dTYUFGWWN3Q0tuV3dHSkZTUFc1bFZMYmkwREtEMWFtS0lMUXdkVUZaUkVVVWFqQWdncUFvaUxJUFUyeUtpaHU0VWNDbE01VWdWQVFCV1F5R0VReHdjMkZlZE02ODZKbmpXQTg4LzhqeitieVRnejcvL0g3eCtTYjNKdmNtbXVjM3l3QWdmdW9aQVlBQUFDQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUlBQUFDQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUlBQUFDQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FDQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FDQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUNBQUFBZ0FBQUlBZ0FBQUlBQUFDQUFBQWdDQUFBQWdBQUFJQUFBQ0FJQUFBQWdBQUFJQWdBQUFJQUFBQ0FBQUFnQ0FBQUFnQUFBSUFBQUNBSUFBQUZBblpCcEJYYkIxMDhZVDR3TTVldlJvYlczdDRWUXFkVGlWU2gwK2VPaFFkWFYxZGZXKzZuM1YxZFg3ZHU3YXRYMzc5bTA3dG0vZnZtUG5ybDNwZE5vcStTdGw1WlBMeXN2TlFRRDQ5a2trRWxsWldWbFpXUmtOL3VkUFdoWVUvSjkvOC9EaHd4czNiYXJjc0tGeXc0Y2ZWSzUvOTkzMzloODRZSUFnQUp6NDZ0ZXZYMUpjWEZKYy9KZC9US2ZUNnlzcjE2eGQ5L1lmVnE5Ni9RMHhBQUVnTHBMSlpQdVNrdllsSlQ4ZjhNK3BWT3F0MWF0WHZQVHlDeXRXN1BqMFU4T0I0OFNUd05RNVdWbFpYYnQwR1R0NjFGc3JYNXMzWjNhdkhqMXljM09OQlFTQUdFa2tFcVhubno5cDRvUjFiNzkxejVqUjMyM1Z5a3hBQUlpWGhpZWROS0IvLzlkV3ZEaHR5cFNPWjU5dElDQUF4T3lUdFY2OUgxOSsyYjh2WHZUNDlHbnQyclkxRUJBQVl1ZVNpeTkrNFhmUFRSdy92a21USnFZQkFrQzhKSlBKdm4xNnYvTDg4djQvN1pkSUpBd0VCSUI0T2VXVVU4YU5IYnRrd2Z3enptaGpHaUFBeE02NUhUdFdMRjM2anovNWlWR0FBQkE3dWJtNUQ5NC83cEdISjUzVW9JRnBnQUFRTzFkMjc3NWt3Zno4RmkyTUFnU0EyQ2txTEZ5MlpMSGZGUUFCSUk3eTh2TG1QVDJudEhObm93QUJJSFp5YzNPZm5EbmpndEpTb3dBQklIWnljbkptUFRiOUI1MDZHUVVJQUhGc3dNeHBqL29WQVJBQTRxaFJvMGF6SDMvOHROTk9Nd29RQUdLblpVSEJJdzlQcWxmUHB6b0lBUEZUMnJuemtFRTNtd01JQUhFMGRQRGc4enI5dlRtQUFCQTd5V1R5d1hIajZ0ZXZieFFnQU1ST205YXRCdzhjYUE0Z0FNVFJvSnR1YlAyOTc1a0RDQUN4azVXVmRldndZZVlBQWtBYy9manl5OXVYbEpnRENBQ3hrMGdrZkJNQUFrQk1kZXZhdGZETU04MEJCSUE0K3NWMTF4a0NDQUJ4MU9PcUsvUHk4c3lCbU1zMEFtSW9LeXVyZDQ4ZTAyZk9QR0Urb2xadDIxa3JBa0NZdTBabVptWk9kblpPYm02VHZMeG1UWnUyYkZsUVVsVFV2cVNrZlVsSjNYd2h0bDQ5cmo2UkFnQUNRREMxdGJYN2EydjNIemp3MldlZnJhK3MvTjgvLzA3anhqL3NlbUdmWHIyNmxKYldxUklVRlJZV0Z4VitzTDdTN29ndHp3RndmSDFlWGIzMHQ4djZYL3Z6Q3krNmVPSGlKZWwwdXU2YzdZckxMcmNnQkFDT3UwKzJiUnQrMjIzZGUvU28zTENoamh6cDRoOTFzeGNFQUNMeXdmcks3ajE2emx1NHNDNGNwcVM0dUduVEpwYUNBRUJFVXFuVXJYZU1LSDlrYXZDVEpCS0pMcVVYMkFnQ0FKR2FXRlkyWis0endZOXhic2VPZG9FQVFOUkdqUjI3N3AxM3dwN2greDNQc1FnRUFLS1dUcWR2R1Ric3k1cWFnR2NvUFBQTW5Kd2N1MEFBSUdyYnRtMmZQaVBrYjJNbGs4a3pXcmUyQ0FRQUFwZytZOGErZmZzQ0hxQk5temEyZ0FCQUFGL1cxSVQ5cWRDMlp3Z0FBZ0NCTEZpME9PRFY4MXZrV3dFQ0FHRnMzTFRwNHkxYlFsMDlMKzgwSzBBQUlKaFZyNzhSNnRKTnZERUFBZ0FCdmY4ZmZ3eDE2Vk5QUGRYOEVRQUlwbkxEaDZFdW5adWJhLzRJQUFTemZjZU9VSmZPenM0MmZ3UUFncW1xcXFvTjlGWUJBb0FBUUdBSEE3MG1STUxvRVFBSXF5WlFBR29PSGpSOEJBQkNTbWFHZVlmcVF3S0FBRUJZb1Y2Vjg2QUFJQUFRVUdabVptNmdBT3o3cnkvTUh3R0FZSm8zYjVaSWhIazZkdWV1bmVhUEFFQXcrYWUzQ0hYcG5Uc0ZBQUdBY0lxTGkwSmQrbE1CUUFBZ29MTTdkQWgxNlMxYnQ1by9BZ0JoSkJLSkxxVVhoTHI2Zi83cEF5dEFBQ0NNc3pwMGFOcTBTWkJMSHp4NGNQUEhIMXNCQWdCaFhOT25UNmhMVjI3NE1CM29OWWhBQUlpN2swOCt1V2VQcTBOZGZlMDc2NndBQVlBd0J0MTQ0MGtOR29TNitzcFZyMXNCQWdBQmZMZFZxK3V1SFJEcTZxbFVhdldhTmJaQWJHVWFBYUVrazhtSEgvcE5xSmNBeXNqSVdMTjJiYWlYSUQzbXRtN2FXQWRQVlZZK3VheTgzS2U2N3dEZ3I5MHpldlQzenprbjRBR1dWVlRZQWdJQVVmdlhYLzJxLzAvN0JUeEFLcFY2cnVMM0ZrR2NlUWlJcUdWbFpkMTc5NWgrZmZ1R1BjYkxyNzY2Yjk4KzYwQUFJQ0pGaFlWbEV5WVVGeFVHUDhtQ1JZdXRBd0dBS0JRVTVBOGROTGhQcjU3SlpETDRZVDdhdlBtbFYxNnhGQVFBanFQR2pSdjk4TUlMZS9mczJiVkxsM3IxNnNwelRqTm56VHB5NUlqdElBQndMRDZUa3NuczdPeWNuSnk4dkx4bVRadTJiRmxRVWxUY29YMUpoL2J0Njg1OS95K3E5dTVkdE9UZnJBd0VJTmJxNWcrUEgyOVRIbjNVK3dCRGhoOERKVzYyYk4wNisrbTU1Z0FDUU96Yy8rQ0VWQ3BsRGlBQXhNdGJxMWRYTEY5dURpQUF4RXROVGMydGQ0d3dCeEFBWXVmQmh4N3k5cjhnQU1UT0g5YXNuZlhVYkhNQUFTQmU5dXpaYy9QUUlYN3pDd1NBZUttdHJiM3BsaUc3ZCs4eENoQUE0bVhzZmVQV3JGMXJEaUFBeE12a3FWT2ZuRFBISEVBQWlKZFpzMmRQZUtqTUhFQUFpSmQ1Q3hlT3VlZGVjNEN2NE1YZ09BRk5uanJWMS80Z0FNUkxPcDIrYzlUb1orYlBOd29RQUdLa3FxcHF5UERocTE1L3d5amc2L0FjQUNlSU45NTg4OUovdU5MZEgzd0hRSXlrVXFteThzbFRwMC8zdTc0Z0FNVHJDLys3eG96NTgwZWJqUUlFZ0xqWXZYdlB2ZVB2WC9yYlpVWUJBa0JjVk8zZE8zM0dqS2Vlbmx0VFUyTWFJQURFNWRZLzg0bFpzNTU2Nmt1M2ZoQUFZdUtkOTk2Yi9mVGM1eW9xRGg4K2JCb2dBTVRnUy82cXF0OHRYLzdzdlBsL1dyL2VOTDVDcTdidERBRUI0RVN3OS9QUGx6Ly8vTEtLMzcrOWVuVTZuVFlRRUFEaTRyV1ZxMjYvYTZRNXdISGxONEdwaTNwZWZkVzVIVHVhQXdnQWNYVDNxSkdKUk1JYzRQanhFRkNzZmNVemg4MmJOVnY1MG9xY25KeFFaenVyUTRlK2ZYclBYN2pJbXNCM0FFUnE1NjVkTTJmTkNudUcyNFlQYjlpd29WMkFBQkMxcWRNZnE5cTdOK0FCOHZMeWZubkxZSXNBQVNCcSsvZnZuMVErT2V3WnJoc3dvRTNyMW5ZQkFrRFU1ajc3N0VlYlE3N1FabVptNXFnN1IxZ0VDQUJScTAybngwK1lHUFlNRjNYcmRsRzNibllCQWtEVWxyL3d3dHAxNjhLZVlkU2RJekl6L2NRYUNBQ1J1L2YrOFdFUDBLWjE2K3V2dmRZaVFBQ0kyanZ2dlZleGZIbllNd3dkUENndkw4OHVRQUNJMnZnSkUydHJhd01lb0dIRGhyY05IMjRSSUFCRTdlTXRXK2JNZlNic0dmcjI2WDFXaHc1MkFRSkExQ1pObnZ6RkYxOEVQRUFpa2ZBQ1FTQUFCUEI1ZGZXVWFkUENudUhjamgxN1huV1ZYWUFBRUxVbm5ueHErNDRkWWM5dys2Mi9icENiYXhjZ0FFVHEwS0ZERThzbWhUMUQ4MmJOQnQ4ODBDNUFBSWpha3FWTGc3ODk3dzNYWDkrcVpVdTdBQUVnVWtlUEhyMXZmT0RmQzZ0ZnYvN0lFWGZZQlFnQVVYdjlqVGRmWGJreTdCa3V1K1NTQzBwTDdRSUVnS2lOZStEQkkwZU9oRDNEM1NQdnlrd203UUlFZ0VoVmJ0aXdjUEdTc0dmNHUzYnQvdWxuUDdNTEVBQ2lOckdzckthbUp1d1poZzBkOHAzR2plMENCSUJJN2RxOWU4WVRnZDgwdUZHalJyOGVOc3d1UUFDSTJyVEhIcXVxcWdwN2huN1g5QzB1S3JRTEVBQWl0Zi9BZ2JMUWJ4cWNUQ2JIakJ4cEZ5QUFSTzJaZWZQKy9OSG1zR2ZvZk41NTNhKzR3aTVBQUloVWJUbzlmc0tFNE1lNDY0N2JjM0p5ckFNRWdFZzkvK0tMYTlhdURYdUcvQll0QnQ3d0M3c0FBU0Jxd2Q4ME9DTWpZK0FOTjdRNC9YUzdBQUVnVXUrKy8vNXpGUlZoejVDVGszUG43YmZaQlFnQVVScy9ZV0lxbFFwN2hpdTdkLzlCcDA1MkFRSkFwTForOGtud053M095TWdZTTJwa3ZYbytxMEVBaU5iRFU2YUVmZFBnakl5TWtxS2lmdGYwdFF2NE9oTE44NXVaUXZndm56ZHRESExkVm0zYmZiTi84WS9uWnRwYVhYUFd1bHBENEcvaWYyUGM5MCswN1NnQlg1T0hnSEQzdHlrRUFOeFQ3QXNCQUhjVFcwTUFjQjl4SDdFN0JBQjNFR3dRQVFCQUFBQVFBRTRzSGoyd1J3UUFBQUVBUUFBQUVBQUFCQUFBQWVEYnpvdEsyaU1DQUlBQUFDQUF4SUZIRDJ3UUFjQWRCTHREQUhBZndkWVFBTnhOc0M4RUFQY1ViSXB2R1M4VHlEZTVzM2lCU2ZkOUJBRDNtbStpdEhQbmVVL1BDZjVSZkxwejU0OHV1ZlRMbXBwaitOL2N1bWxqa0krbFZkdDJQaTM1VzNrSWlBRGVmUHZ0bDE5NU5mZ3hUbS9lL09hYmJySU9CQUFpZGQ4REQ2VFQ2ZURIdVBGZnJpOG95TGNPQkFDaXMzSFRwZ1dMRndjL1JuWjI5c2c3UmxnSEFnQ1IrczJrU2NmMjhmZHY1b3JMTGkwOS8zenJJSVk4Q1V3d3UzZnZlV3ptNDcrOFpYRHdrNHk1Njg0cnJycjZtRHdrVlZZKzJXWVJBTncxL24vVFo4dzRldlJJUmtZaStFa0s4dk8zYk4xNkxGWlo3dk9aYjR0RTgveG1wZ0FRUTU0REFCQUFBQVFBQUFFQVFBQUFFQUFBQkFBQUFRQkFBQUFRQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFCQUFBQVFBQUFFQVFBQUFFQUFBQkFBQUFRQkFBQUFRQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFCQUFJd0FRQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUFRQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUFRQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBRUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUJBRUFBQUJBQUFBUUFBQUVBUUFBQUVBQUFCQUFBQVFCQUFBQVFBQUFFQUFBQkFFQUFBQkFBQUFRQUFBRUFRQUFBRUFBQUJBQUFBUUJBQUFBUUFBQUJBRUFBQUJBQUFBUUFnQlBQZndQbGdYK3o0M282a2dBQUFBQkpSVTVFcmtKZ2dnPT0iLCJzaXplcyI6IjUxMng1MTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIiwicHVycG9zZSI6ImFueSBtYXNrYWJsZSJ9XX0=">
+<title>Recomp Fuel — 7-Day Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF7F2; --ink:#181B17; --muted:#74726A;
+    --card:#FFFFFF; --line:#E8E2D6; --line-strong:#D9D2C3;
+    --pro:#EA4E1B; --car:#D49200; --fat:#3F7A5B; --accent:#EA4E1B;
+    --shadow:0 1px 0 rgba(24,27,23,.04), 0 8px 22px -16px rgba(24,27,23,.28);
+    --safe-t:env(safe-area-inset-top,0px);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+    font-family:'Inter',system-ui,-apple-system,sans-serif;line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 96px}
+
+  /* ---- Header (compact) ---- */
+  header.top{padding:calc(20px + var(--safe-t)) 0 14px}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent);margin:0 0 8px;font-weight:700}
+  h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(30px,9vw,52px);
+    line-height:.92;letter-spacing:-.02em;margin:0;text-transform:uppercase}
+  h1 span{color:var(--accent)}
+  .lede{margin:11px 0 0;color:var(--muted);font-size:14px;max-width:52ch}
+
+  /* ---- Sticky nav ---- */
+  nav.bar{position:sticky;top:0;z-index:30;background:var(--bg);
+    min-height:62px;padding:8px 0;border-bottom:1px solid var(--line);
+    margin-top:14px;display:flex;align-items:center;gap:8px}
+  .navbtn{flex:none;width:46px;height:46px;min-height:46px;border-radius:12px;border:1px solid var(--line-strong);
+    background:var(--card);color:var(--ink);font-size:20px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;transition:.12s}
+  .navbtn:active{transform:scale(.94)}
+  .navbtn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .navbtn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .nav-center{flex:1;min-width:0;text-align:center;cursor:pointer;overflow:hidden;
+    border:1px solid var(--line-strong);background:var(--card);border-radius:12px;
+    height:46px;min-height:46px;padding:4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+  .nav-center .nd{font-family:'Archivo',sans-serif;font-weight:900;font-size:14px;line-height:1.05;white-space:nowrap;text-transform:uppercase;letter-spacing:.02em}
+  .nav-center .ns{font-family:'Space Mono',monospace;font-size:9px;line-height:1;white-space:nowrap;color:var(--muted);letter-spacing:.08em;margin-top:2px}
+  .nav-center.today .nd{color:var(--accent)}
+  .cartbtn{flex:none;width:46px;height:46px;min-height:46px;border-radius:12px;border:1px solid var(--line-strong);
+    background:var(--card);font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.12s}
+  .cartbtn:active{transform:scale(.94)}
+  .cartbtn.on{background:var(--accent);border-color:var(--accent)}
+
+  /* day pills */
+  .pills{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .pills::-webkit-scrollbar{display:none}
+  .pill{flex:none;font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;text-transform:uppercase;
+    letter-spacing:.03em;border:1px solid var(--line);background:var(--card);color:var(--muted);
+    padding:8px 13px;border-radius:999px;cursor:pointer;transition:.12s}
+  .pill[aria-current="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .pill.istoday::after{content:"•";color:var(--accent);margin-left:5px}
+  .pill[aria-current="true"].istoday::after{color:#fff}
+
+  /* ---- Panels ---- */
+  .panel{display:none;animation:fade .22s ease}
+  .panel.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  .todaynote{font-family:'Space Mono',monospace;font-size:11.5px;color:var(--accent);
+    margin:18px 0 -4px;letter-spacing:.04em;font-weight:700}
+  .daybar{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:8px 0 6px}
+  .daybar h2{font-family:'Archivo',sans-serif;font-weight:900;font-size:24px;
+    text-transform:uppercase;letter-spacing:-.01em;margin:0}
+  .daybar .kcal{font-family:'Space Mono',monospace;font-weight:700;font-size:13px;color:var(--ink);
+    background:#fff;border:1px solid var(--line-strong);padding:4px 10px;border-radius:8px}
+
+  /* scoreboard */
+  .score{background:var(--ink);color:#fff;border-radius:14px;padding:15px 16px;margin-bottom:16px;box-shadow:var(--shadow)}
+  .score .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .score .lbl{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.14em;
+    text-transform:uppercase;color:#b9b6ac}
+  .score .big{font-family:'Archivo',sans-serif;font-weight:900;font-size:28px;line-height:1}
+  .score .big small{font-size:13px;color:#b9b6ac;font-weight:700}
+  .bar{height:9px;border-radius:6px;background:#34372f;margin-top:11px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:var(--pro);border-radius:6px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .score .macros{display:flex;gap:14px;margin-top:13px;flex-wrap:wrap}
+  .score .macros div{font-family:'Space Mono',monospace;font-size:12px;color:#e9e6dd}
+  .score .macros b{font-size:14px}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
+
+  /* meal card */
+  .meal{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:15px 16px;margin-bottom:11px;box-shadow:var(--shadow)}
+  .meal-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .meal-tag{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--accent);font-weight:700}
+  .meal h3{font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;margin:3px 0 0;line-height:1.15}
+  .meal-kcal{font-family:'Space Mono',monospace;font-weight:700;font-size:12.5px;color:var(--muted);flex:none}
+
+  table.macro{width:100%;border-collapse:collapse;margin-top:12px;font-family:'Space Mono',monospace;font-size:12.5px}
+  table.macro th,table.macro td{padding:7px 4px;text-align:center;border-top:1px solid var(--line)}
+  table.macro th{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;border-top:0}
+  table.macro td{font-weight:700}
+  table.macro td:first-child,table.macro th:first-child{text-align:left;color:var(--muted);font-weight:400}
+  .m-pro{color:var(--pro)}.m-car{color:var(--car)}.m-fat{color:var(--fat)}
+
+  /* recipe (native details) */
+  details.recipe{margin-top:12px;border-top:1px dashed var(--line-strong);padding-top:4px}
+  details.recipe summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;
+    min-height:44px;font-family:'Archivo',sans-serif;font-weight:800;font-size:13px;
+    text-transform:uppercase;letter-spacing:.03em;color:var(--accent)}
+  details.recipe summary::-webkit-details-marker{display:none}
+  .chev{transition:transform .2s;font-size:11px}
+  details[open].recipe summary .chev{transform:rotate(90deg)}
+  .recipe-body{padding:4px 0 6px}
+  .recipe-meta{font-family:'Space Mono',monospace;font-size:11.5px;color:var(--muted);margin:0 0 10px}
+  .rsec{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:10px 0 6px;font-weight:700}
+  .ing{list-style:none;margin:0;padding:0;font-size:14px;color:#3a3c37}
+  .ing li{padding:3px 0 3px 16px;position:relative}
+  .ing li::before{content:"";position:absolute;left:2px;top:11px;width:5px;height:5px;border-radius:50%;background:var(--line-strong)}
+  ol.steps{margin:0;padding:0;counter-reset:s;list-style:none}
+  ol.steps li{position:relative;padding:7px 0 7px 34px;font-size:14px;border-top:1px solid var(--line);counter-increment:s}
+  ol.steps li:first-child{border-top:0}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:7px;width:23px;height:23px;
+    background:var(--ink);color:#fff;border-radius:7px;font-family:'Space Mono',monospace;
+    font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+
+  /* shopping */
+  .shop-intro{margin:18px 0 6px;color:var(--muted);font-size:14px}
+  .shop-actions{display:flex;gap:10px;margin:12px 0 18px;flex-wrap:wrap;align-items:center}
+  .btn{font-family:'Archivo',sans-serif;font-weight:800;font-size:12px;text-transform:uppercase;
+    letter-spacing:.04em;border:1px solid var(--line-strong);background:#fff;color:var(--ink);
+    padding:11px 15px;border-radius:11px;cursor:pointer;transition:.12s;min-height:44px}
+  .btn:active{transform:scale(.97)}
+  .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .progress-pill{font-family:'Space Mono',monospace;font-size:12.5px;color:var(--muted)}
+  .shop-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:620px){.shop-grid{grid-template-columns:1fr 1fr}}
+  .shop-cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+  .shop-cat h3{font-family:'Archivo',sans-serif;font-weight:800;font-size:14px;text-transform:uppercase;
+    letter-spacing:.03em;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+  .shop-cat h3 .sq{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+  .shop-cat ul{list-style:none;margin:0;padding:0}
+  .item{display:flex;align-items:flex-start;gap:11px;padding:9px 0;cursor:pointer;font-size:14px;min-height:44px}
+  .item input{appearance:none;-webkit-appearance:none;width:21px;height:21px;border:1.5px solid var(--line-strong);
+    border-radius:6px;margin:0;flex:none;cursor:pointer;position:relative;transition:.12s}
+  .item input:checked{background:var(--accent);border-color:var(--accent)}
+  .item input:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;
+    border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .item input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .item .name{padding-top:1px}
+  .item .qty{color:var(--muted);font-family:'Space Mono',monospace;font-size:12px;margin-left:auto;
+    padding-left:8px;white-space:nowrap;padding-top:2px}
+  .item.done .name{text-decoration:line-through;color:var(--muted)}
+
+  footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  footer b{color:var(--ink)}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* ---- Dark mode (follows the system setting) ---- */
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#14160F; --ink:#F1EEE4; --muted:#9C9A8E;
+      --card:#1D2017; --line:#2A2D22; --line-strong:#3A3E31;
+      --pro:#FF6A3D; --car:#E8A41C; --fat:#5FA77E; --accent:#FF6A3D;
+      --shadow:0 1px 0 rgba(0,0,0,.30), 0 10px 26px -16px rgba(0,0,0,.65);
+    }
+    /* scoreboard must stay a dark raised panel (it uses light text) */
+    .score{background:#23271C;border:1px solid #34382B}
+    .bar{background:#34382B}
+    /* chips/buttons that were white -> use the card surface */
+    .daybar .kcal{background:var(--card)}
+    .btn{background:var(--card)}
+    /* active day pill: light chip with dark text */
+    .pill[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+    .pill[aria-current="true"].istoday::after{color:var(--bg)}
+    /* hover states that flipped to a light fill */
+    .navbtn:hover,.btn:hover{color:var(--bg)}
+    /* recipe step-number badges */
+    ol.steps li::before{background:var(--accent);color:#14160F}
+    /* ingredient list had near-black text */
+    .ing{color:#CFCCC2}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <p class="eyebrow">7-Day Plan · Body Recomposition</p>
+    <h1>Recomp <span>Fuel.</span></h1>
+    <p class="lede">≈120&nbsp;g protein/day · ~2,100&nbsp;kcal · 4 meals. Tap a meal for its recipe.</p>
+  </header>
+
+  <nav class="bar" aria-label="Day navigation">
+    <button class="navbtn" id="prev" aria-label="Previous day">‹</button>
+    <div class="nav-center" id="navCenter" role="button" tabindex="0" aria-label="Jump to today">
+      <span class="nd" id="navDay">—</span>
+      <span class="ns" id="navSub">tap for today</span>
+    </div>
+    <button class="navbtn" id="next" aria-label="Next day">›</button>
+    <button class="cartbtn" id="cartToggle" aria-label="Shopping list">🛒</button>
+  </nav>
+
+  <div class="pills" id="pills" role="tablist" aria-label="Quick day select"></div>
+
+  <main id="panels"></main>
+
+  <footer>
+    <b>Note:</b> macros are planning approximations — they shift with brands, cuts and cooking. Days run slightly protein-rich, which suits recomp. Tune portions to your appetite and progress over 2–3 weeks. Not medical advice; check with a doctor or registered dietitian for anything specific to you.
+  </footer>
+</div>
+
+<script>
+const TARGET_PROTEIN = 120;
+const DAYNAMES = {Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",Thu:"Thursday",Fri:"Friday",Sat:"Saturday",Sun:"Sunday"};
+
+const DAYS = [
+ { d:"Mon", meals:[
+  { tag:"Breakfast", name:"Greek yogurt & berry oats", p:30,c:75,f:6, time:"5 min · no cook",
+    ing:["200g Greek yogurt (0–2%)","60g oats","100g mixed berries","1 tsp honey"],
+    steps:["Spoon the yogurt into a bowl and stir in the oats.","Top with berries and a drizzle of honey.","Eat now, or leave to soak overnight in the fridge for creamier oats."] },
+  { tag:"Lunch", name:"Chicken & rice bowl", p:52,c:82,f:21, time:"25 min",
+    ing:["140g chicken breast","240g cooked rice","Handful mixed veg","1 tbsp olive oil"],
+    steps:["Season the chicken with salt, pepper and paprika.","Pan-fry in ½ tbsp oil, 5–6 min per side, until cooked through. Rest, then slice.","Cook rice per pack; steam or microwave the veg.","Build the bowl and finish with the remaining oil."] },
+  { tag:"Snack", name:"Banana & almonds", p:9,c:36,f:15, time:"1 min",
+    ing:["1 banana","28g almonds"],
+    steps:["Eat the banana with a small handful of almonds. Done."] },
+  { tag:"Dinner", name:"Salmon & sweet potato", p:40,c:48,f:24, time:"30 min",
+    ing:["150g salmon fillet","220g sweet potato","Spinach","½ tbsp olive oil"],
+    steps:["Heat oven to 200°C. Cube the sweet potato, toss in oil, roast 25 min.","Add seasoned salmon to the tray for the last 12–14 min (or pan-fry skin-down 4 min, flip 2 min).","Wilt spinach in a hot pan for 1 min and serve alongside."] },
+ ]},
+ { d:"Tue", meals:[
+  { tag:"Breakfast", name:"Veggie omelette & toast", p:28,c:36,f:24, time:"12 min",
+    ing:["3 eggs","2 slices wholegrain bread","Peppers & spinach","½ tbsp olive oil"],
+    steps:["Whisk the eggs with salt and pepper.","Soften chopped peppers in the oil for 2 min, add spinach to wilt.","Pour in the eggs, cook on low, fold once set.","Toast the bread and serve."] },
+  { tag:"Lunch", name:"Beef mince pasta", p:44,c:88,f:14, time:"20 min",
+    ing:["120g 5% beef mince","240g cooked pasta","Tomato & veg sauce"],
+    steps:["Boil the pasta.","Brown the mince in a dry pan, breaking it up.","Add tomato sauce and veg, simmer 8 min.","Toss through the drained pasta."] },
+  { tag:"Snack", name:"Yogurt & banana", p:21,c:46,f:1, time:"2 min",
+    ing:["200g Greek yogurt","1 banana"],
+    steps:["Slice the banana over the yogurt and eat."] },
+  { tag:"Dinner", name:"Chicken, sweet potato & broccoli", p:44,c:58,f:18, time:"30 min",
+    ing:["150g chicken breast","220g sweet potato","Broccoli","½ tbsp olive oil"],
+    steps:["Roast cubed sweet potato (tossed in oil) at 200°C for 25 min.","Pan-fry seasoned chicken 5–6 min per side; rest and slice.","Steam the broccoli 4–5 min and plate up."] },
+ ]},
+ { d:"Wed", meals:[
+  { tag:"Breakfast", name:"Greek yogurt protein oats", p:40,c:64,f:14, time:"5 min · no cook",
+    ing:["300g Greek yogurt (0–2%)","50g oats","1 tbsp peanut butter","1 banana"],
+    steps:["Stir the oats into the Greek yogurt.","Top with sliced banana and peanut butter.","Eat now, or soak overnight in the fridge for creamier oats."] },
+  { tag:"Lunch", name:"Tuna rice bowl", p:46,c:72,f:12, time:"15 min",
+    ing:["2 tins tuna (160g drained)","220g cooked rice","Sweetcorn & peppers","1 tbsp light mayo"],
+    steps:["Cook the rice and let it cool a little.","Drain the tuna and mix with the light mayo.","Combine with rice, sweetcorn and chopped peppers."] },
+  { tag:"Snack", name:"Cottage cheese & apple", p:18,c:25,f:5, time:"2 min",
+    ing:["150g cottage cheese","1 apple"],
+    steps:["Slice the apple and eat with the cottage cheese."] },
+  { tag:"Dinner", name:"Salmon & potatoes", p:38,c:50,f:24, time:"25 min",
+    ing:["150g salmon fillet","220g potatoes","Green salad","1 tbsp olive oil"],
+    steps:["Boil cubed potatoes for ~15 min until tender.","Pan-fry salmon skin-down 4 min, flip and cook 2 min more.","Serve with a green salad dressed in olive oil."] },
+ ]},
+ { d:"Thu", meals:[
+  { tag:"Breakfast", name:"Yogurt oat bowl", p:28,c:62,f:9, time:"5 min · no cook",
+    ing:["200g Greek yogurt","50g oats","Berries","15g almonds"],
+    steps:["Mix yogurt and oats, top with berries and almonds.","Eat now or soak 10 min for softer oats."] },
+  { tag:"Lunch", name:"Chicken & avocado wrap", p:45,c:70,f:22, time:"15 min",
+    ing:["140g chicken breast","1 wholegrain wrap","Salad","½ avocado","Drizzle olive oil"],
+    steps:["Pan-fry seasoned chicken; rest and slice.","Mash the avocado and spread over the wrap.","Add chicken and salad, roll up tightly."] },
+  { tag:"Snack", name:"Cottage cheese & berry bowl", p:27,c:16,f:8, time:"2 min",
+    ing:["250g cottage cheese","Handful berries","1 tsp honey"],
+    steps:["Spoon the cottage cheese into a bowl.","Top with berries and a drizzle of honey."] },
+  { tag:"Dinner", name:"Beef stir-fry & rice", p:40,c:72,f:16, time:"18 min",
+    ing:["120g 5% beef mince","240g cooked rice","Stir-fry veg","Soy sauce"],
+    steps:["Cook the rice.","Stir-fry the mince in a hot pan, add veg and a splash of soy.","Serve over the rice."] },
+ ]},
+ { d:"Fri", meals:[
+  { tag:"Breakfast", name:"Scrambled eggs & avocado toast", p:26,c:34,f:26, time:"10 min",
+    ing:["3 eggs","2 slices wholegrain bread","½ avocado"],
+    steps:["Whisk the eggs and cook low and slow, stirring, until just set.","Toast the bread and top with mashed avocado.","Pile the eggs on top."] },
+  { tag:"Lunch", name:"Chicken, sweet potato & broccoli", p:50,c:56,f:14, time:"30 min",
+    ing:["150g chicken breast","220g sweet potato","Broccoli","½ tbsp olive oil"],
+    steps:["Roast cubed sweet potato at 200°C for 25 min.","Pan-fry seasoned chicken 5–6 min per side; slice.","Steam the broccoli and serve."] },
+  { tag:"Snack", name:"Cottage cheese & berries", p:18,c:40,f:6, time:"2 min",
+    ing:["150g cottage cheese","Berries","1 banana"],
+    steps:["Top the cottage cheese with berries and sliced banana."] },
+  { tag:"Dinner", name:"Tuna pasta bake", p:38,c:80,f:22, time:"25 min",
+    ing:["120g tuna","240g cooked pasta","Sweetcorn","Light cheese","Splash of milk"],
+    steps:["Boil the pasta.","Mix with tuna, sweetcorn, a little cheese and a splash of milk.","Top with cheese and grill or bake 8 min until golden."] },
+ ]},
+ { d:"Sat", meals:[
+  { tag:"Breakfast", name:"Greek yogurt berry oats", p:40,c:64,f:12, time:"5 min · no cook",
+    ing:["300g Greek yogurt (0–2%)","50g oats","Berries","1 tsp honey"],
+    steps:["Stir the oats into the Greek yogurt.","Top with berries and a drizzle of honey.","Soak 10 min for softer oats if you like."] },
+  { tag:"Lunch", name:"Chicken & lentil rice bowl", p:48,c:78,f:14, time:"20 min",
+    ing:["120g chicken breast","100g cooked lentils","180g cooked rice","Veg"],
+    steps:["Cook the rice and warm the lentils.","Pan-fry the chicken; rest and slice.","Combine with rice, lentils and veg."] },
+  { tag:"Snack", name:"Yogurt & almonds", p:16,c:18,f:18, time:"2 min",
+    ing:["150g Greek yogurt","25g almonds"],
+    steps:["Stir the almonds through the yogurt."] },
+  { tag:"Dinner", name:"Salmon & potatoes", p:40,c:50,f:24, time:"25 min",
+    ing:["150g salmon fillet","220g potatoes","Spinach salad","1 tbsp olive oil"],
+    steps:["Boil cubed potatoes ~15 min.","Pan-fry salmon skin-down 4 min, flip 2 min.","Serve with a spinach salad dressed in oil."] },
+ ]},
+ { d:"Sun", meals:[
+  { tag:"Breakfast", name:"Cheese omelette & toast", p:30,c:36,f:24, time:"12 min",
+    ing:["3 eggs","2 slices wholegrain bread","Light cheese","Veg"],
+    steps:["Whisk the eggs with salt and pepper.","Cook in a pan, scatter over cheese and veg, fold once set.","Toast the bread and serve."] },
+  { tag:"Lunch", name:"Beef & rice", p:44,c:70,f:16, time:"20 min",
+    ing:["120g 5% beef mince","220g cooked rice","Broccoli","½ tbsp olive oil"],
+    steps:["Cook the rice.","Brown the mince in a pan.","Steam the broccoli and combine."] },
+  { tag:"Snack", name:"Apple & peanut butter", p:8,c:30,f:16, time:"2 min",
+    ing:["1 apple","1 tbsp peanut butter"],
+    steps:["Slice the apple and spread or dip with peanut butter."] },
+  { tag:"Dinner", name:"Chicken pasta", p:45,c:75,f:14, time:"20 min",
+    ing:["140g chicken breast","240g cooked pasta","Mixed veg","Tomato sauce"],
+    steps:["Boil the pasta.","Pan-fry the chicken; rest and slice.","Toss with tomato sauce, veg and the pasta."] },
+ ]},
+];
+
+const SHOP = [
+  { cat:"Protein", color:"#EA4E1B", items:[
+    ["Chicken breast","~1.1 kg"],["Lean beef mince (5%)","~400 g"],["Salmon fillets","×3 (~130 g each)"],
+    ["Canned tuna","×5 tins (145 g each)"],["Eggs","×12"],["Greek yogurt (0–2%)","~2 kg (2 × 1 kg tubs)"],
+    ["Cottage cheese","2 tubs (300 g each)"],["Milk","1 L"],
+    ["Canned lentils","1 can (400 g)"],["Light cheese","1 block (250 g)"] ]},
+  { cat:"Carbs", color:"#D49200", items:[
+    ["Oats","1 bag (1 kg)"],["Rice","1 kg bag"],["Wholewheat pasta","1 bag (500 g)"],["Sweet potatoes","~6 (~1.3 kg)"],
+    ["Potatoes","~4 (~800 g)"],["Wholegrain bread","1 loaf (800 g)"],["Wholegrain wraps","1 pack (×6)"],
+    ["Bananas","~7"],["Apples","~4"],["Mixed berries","1 frozen bag (500 g)"],["Sweetcorn","1 can (325 g)"],["Honey","1 jar (340 g)"] ]},
+  { cat:"Fats", color:"#3F7A5B", items:[
+    ["Olive oil","1 bottle (500 ml)"],["Peanut / almond butter","1 jar (340 g)"],["Almonds","1 bag (200 g)"],["Avocados","~3"] ]},
+  { cat:"Veg & fresh", color:"#5B8C3E", items:[
+    ["Broccoli","2 heads (~700 g)"],["Spinach","1 bag (200 g)"],["Bell peppers","×4"],["Carrots","1 bag (500 g)"],
+    ["Frozen mixed veg","1 bag (1 kg)"],["Onions & garlic","1 bag + 1 bulb"],["Tomatoes / passata","1 carton (500 g)"],["Lemons","×2"] ]},
+  { cat:"Pantry & seasoning", color:"#8a8576", items:[
+    ["Salt, pepper, paprika, herbs","1 each"],["Soy sauce","1 bottle (150 ml)"],["Light mayo","1 jar (450 g)"] ]},
+];
+
+const panels = document.getElementById('panels');
+const pills = document.getElementById('pills');
+const fullDay = d => DAYNAMES[d];
+
+/* today index, Monday-first */
+const jsDay = new Date().getDay();              // 0=Sun..6=Sat
+const TODAY = ({0:6,1:0,2:1,3:2,4:3,5:4,6:5})[jsDay];
+
+let current = TODAY;   // 0..6 or 'shop'
+
+/* build day panels + pills */
+DAYS.forEach((day,i)=>{
+  let P=0,C=0,F=0;
+  day.meals.forEach(m=>{P+=m.p;C+=m.c;F+=m.f});
+  const KCAL=Math.round(P*4+C*4+F*9);
+  const pct=Math.min(100,Math.round(P/TARGET_PROTEIN*100));
+
+  const pill=document.createElement('button');
+  pill.className='pill'+(i===TODAY?' istoday':'');
+  pill.id='pill-'+i;pill.textContent=day.d;
+  pill.setAttribute('aria-current','false');
+  pill.onclick=()=>go(i);
+  pills.appendChild(pill);
+
+  let mealsHTML='';
+  day.meals.forEach((m,mi)=>{
+    const k=Math.round(m.p*4+m.c*4+m.f*9);
+    mealsHTML+=`
+      <article class="meal">
+        <div class="meal-head">
+          <div><div class="meal-tag">${m.tag}</div><h3>${m.name}</h3></div>
+          <div class="meal-kcal">${k} kcal</div>
+        </div>
+        <table class="macro">
+          <thead><tr><th>Per meal</th><th>Protein</th><th>Carbs</th><th>Fat</th><th>kcal</th></tr></thead>
+          <tbody><tr><td>amount</td>
+            <td class="m-pro">${m.p} g</td><td class="m-car">${m.c} g</td>
+            <td class="m-fat">${m.f} g</td><td>${k}</td></tr></tbody>
+        </table>
+        <details class="recipe">
+          <summary><span class="chev">▶</span> Recipe &amp; method</summary>
+          <div class="recipe-body">
+            <p class="recipe-meta">⏱ ${m.time}</p>
+            <p class="rsec">Ingredients</p>
+            <ul class="ing">${m.ing.map(x=>`<li>${x}</li>`).join('')}</ul>
+            <p class="rsec">Method</p>
+            <ol class="steps">${m.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+          </div>
+        </details>
+      </article>`;
+  });
+
+  const panel=document.createElement('section');
+  panel.className='panel';panel.id='panel-'+i;
+  panel.innerHTML=`
+    ${i===TODAY?'<p class="todaynote">★ Today\u2019s meals</p>':''}
+    <div class="daybar"><h2>${fullDay(day.d)}</h2><span class="kcal">${KCAL} kcal total</span></div>
+    <div class="score">
+      <div class="row"><span class="lbl">Protein today</span><span class="lbl">Target ${TARGET_PROTEIN} g</span></div>
+      <div class="row"><span class="big">${P}<small> g</small></span><span class="big" style="font-size:17px;color:#b9b6ac">${pct}%</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="macros">
+        <div><span class="dot" style="background:var(--pro)"></span>Protein <b>${P}g</b></div>
+        <div><span class="dot" style="background:var(--car)"></span>Carbs <b>${C}g</b></div>
+        <div><span class="dot" style="background:var(--fat)"></span>Fat <b>${F}g</b></div>
+      </div>
+    </div>
+    ${mealsHTML}`;
+  panels.appendChild(panel);
+});
+
+/* shopping panel */
+let totalItems=0,gridHTML='';
+SHOP.forEach((cat,ci)=>{
+  let li='';
+  cat.items.forEach(it=>{totalItems++;
+    li+=`<li><label class="item"><input type="checkbox" data-key="${cat.cat}|${it[0]}" onchange="tick(this)">
+      <span class="name">${it[0]}</span><span class="qty">${it[1]}</span></label></li>`;});
+  gridHTML+=`<div class="shop-cat"><h3><span class="sq" style="background:${cat.color}"></span>${cat.cat}</h3><ul>${li}</ul></div>`;
+});
+const shopPanel=document.createElement('section');
+shopPanel.className='panel';shopPanel.id='panel-shop';
+shopPanel.innerHTML=`
+  <div class="daybar"><h2>Shopping List</h2></div>
+  <p class="shop-intro">One person, one week — covers every meal in the plan. Tap to check items off.</p>
+  <div class="shop-actions">
+    <button class="btn" onclick="clearAll()">Reset list</button>
+    <span class="progress-pill" id="shopProg">0 / ${totalItems} in basket</span>
+  </div>
+  <div class="shop-grid">${gridHTML}</div>`;
+panels.appendChild(shopPanel);
+
+/* navigation */
+const navDay=document.getElementById('navDay');
+const navSub=document.getElementById('navSub');
+const navCenter=document.getElementById('navCenter');
+const cartToggle=document.getElementById('cartToggle');
+
+function go(key){
+  current=key;
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.pill').forEach(p=>p.setAttribute('aria-current','false'));
+  cartToggle.classList.remove('on');
+
+  if(key==='shop'){
+    document.getElementById('panel-shop').classList.add('active');
+    cartToggle.classList.add('on');
+    navDay.textContent='Shopping';navSub.textContent='tap day to return';
+    navCenter.classList.remove('today');
+  }else{
+    document.getElementById('panel-'+key).classList.add('active');
+    document.getElementById('pill-'+key).setAttribute('aria-current','true');
+    navDay.textContent=fullDay(DAYS[key].d);
+    const isT=key===TODAY;
+    navSub.textContent=isT?'today':'tap for today';
+    navCenter.classList.toggle('today',isT);
+    document.getElementById('pill-'+key).scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+  }
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function step(dir){
+  let i = (current==='shop') ? TODAY : current;
+  i=(i+dir+7)%7;
+  go(i);
+}
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+cartToggle.onclick=()=>go(current==='shop'?TODAY:'shop');
+navCenter.onclick=()=>go(TODAY);
+navCenter.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(TODAY);}};
+
+/* swipe between days on touch */
+let x0=null;
+document.getElementById('panels').addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+document.getElementById('panels').addEventListener('touchend',e=>{
+  if(x0===null)return;
+  const dx=e.changedTouches[0].clientX-x0;
+  if(Math.abs(dx)>60 && current!=='shop'){ step(dx<0?1:-1); }
+  x0=null;
+});
+
+/* shopping check state — saved on this device */
+const SHOP_KEY='recompFuelShop_v1';
+function loadSet(){try{return new Set(JSON.parse(localStorage.getItem(SHOP_KEY)||'[]'));}catch(e){return new Set();}}
+function saveSet(s){try{localStorage.setItem(SHOP_KEY,JSON.stringify([...s]));}catch(e){}}
+let checkedSet=loadSet();
+function updateProg(){const el=document.getElementById('shopProg');if(el)el.textContent=`${checkedSet.size} / ${totalItems} in basket`;}
+function tick(b){const k=b.dataset.key;b.closest('.item').classList.toggle('done',b.checked);
+  if(b.checked)checkedSet.add(k);else checkedSet.delete(k);saveSet(checkedSet);updateProg();}
+function clearAll(){document.querySelectorAll('.item input').forEach(b=>{b.checked=false;b.closest('.item').classList.remove('done');});
+  checkedSet.clear();saveSet(checkedSet);updateProg();}
+/* restore previously-ticked items */
+document.querySelectorAll('#panel-shop .item input').forEach(b=>{
+  if(checkedSet.has(b.dataset.key)){b.checked=true;b.closest('.item').classList.add('done');}
+});
+updateProg();
+
+/* start on TODAY */
+go(TODAY);
+</script>
+</body>
+</html>
